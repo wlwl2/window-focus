@@ -10,6 +10,11 @@ that is focused.
 The quality of the effect depends upon the Atom UI theme and the Syntax theme
 that you choose, and the colors of the borders.
 
+## Features
+
+- Allows the git diff CSS to be seen in the editor.
+- Tries to not affect clientWidth, soft wrap & scrolling.
+
 ## Change Log
 
 - 20 Dec 2026
