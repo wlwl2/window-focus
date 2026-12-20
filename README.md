@@ -9,3 +9,10 @@ that is focused.
 
 The quality of the effect depends upon the Atom UI theme and the Syntax theme
 that you choose, and the colors of the borders.
+
+## Change Log
+
+- 20 Dec 2026
+  - Now allows the git diff CSS to be seen.
+  - No longer affects clientWidth, soft wrap & scrolling (at least as much 
+    as before).
