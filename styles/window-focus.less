@@ -1,17 +1,18 @@
-.tree-view:focus {
-  outline: 2px solid blue;
-  outline-offset: -2px;
+.tool-panel.tree-view {
+  border: 2px solid transparent;
 }
 
-.is-focused {
-  position: relative;
+.tool-panel.tree-view:focus,
+.tool-panel.tree-view:focus-within {
+  border: 2px solid blue;
+}
 
-  &::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    border: 2px solid grey;
-    pointer-events: none;
-    z-index: 10;
-  }
+atom-text-editor {
+  border: 2px solid transparent;
+  border-left: none;
+}
+
+atom-text-editor.is-focused {
+  border: 2px solid grey;
+  border-left: none;
 }
