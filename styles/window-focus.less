@@ -1,7 +1,17 @@
 .tree-view:focus {
-  box-shadow: inset 0 0 0 2px blue;
+  outline: 2px solid blue;
+  outline-offset: -2px;
 }
 
 .is-focused {
-  box-shadow: inset 0 0 0 2px grey;
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border: 2px solid grey;
+    pointer-events: none;
+    z-index: 10;
+  }
 }
