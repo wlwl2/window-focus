@@ -39,7 +39,8 @@ You might also want to deal with pane splitting in all directions to restore
 the scroll position.
 
 Atom also has a bug with alt-tab (.scroll-view?) on pane splits where many lines
-in the bottom half are hidden when you switch back to the window.
+in the bottom half are hidden when you switch back to the window. There is a 
+5-line solution for this bug.
 
 All of these bugs can be resolved cleanly.
 
